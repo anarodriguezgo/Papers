@@ -1,2 +1,2 @@
 # Papers
-My papers
+Papers and other public files.
